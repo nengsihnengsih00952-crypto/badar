@@ -1,3 +1,4 @@
 # badar
 
-badar isi fail readme
+badar isi fail readmoi
+badar
